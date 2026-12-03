@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Willow Voice</title>
+        <item>
+            <title>2.6.19</title>
+            <pubDate>Thu, 03 Dec 2026 02:20:33 +0000</pubDate>
+            <sparkle:version>2.6.19</sparkle:version>
+            <sparkle:shortVersionString>2.6.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LiuLawrence45/stt-sparkle-update/releases/download/v2.6.19/Willow.Installer.dmg" length="66275086" type="application/octet-stream" sparkle:edSignature="3KVtuwvUk0Irzuo7j4JDxcm0/91CM7UJHLHFv5NhLuNaZq1pvD873RYJs/sd41R7qrVoBGwHVb6tCVRBO1X/AA==" />
+        </item>
+    </channel>
+</rss>
