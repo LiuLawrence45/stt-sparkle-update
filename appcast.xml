@@ -8,7 +8,7 @@
             <sparkle:version>2.7.2</sparkle:version>
             <sparkle:shortVersionString>2.7.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/LiuLawrence45/stt-sparkle-update/releases/download/v2.7.2/Willow.Installer.dmg" length="105466087" type="application/octet-stream" sparkle:edSignature="DSVU1XVqG4SromEk8hFrsAdv8mkLn3qQrTajj3/2M/pV1pCf/TyVAcYJCUkWjCgY1W73JTWCdTHmVMm1ty2zCQ==" />
+            <enclosure url="https://downloads.willowvoice.com/mac/v2.7.2/Willow.Installer.dmg" length="105466087" type="application/octet-stream" sparkle:edSignature="DSVU1XVqG4SromEk8hFrsAdv8mkLn3qQrTajj3/2M/pV1pCf/TyVAcYJCUkWjCgY1W73JTWCdTHmVMm1ty2zCQ==" />
         </item>
     </channel>
 </rss>
