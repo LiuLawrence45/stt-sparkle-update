@@ -3,12 +3,12 @@
     <channel>
         <title>Willow Voice</title>
         <item>
-            <title>2.7.4</title>
-            <pubDate>Sat, 19 Dec 2026 21:33:15 +0000</pubDate>
-            <sparkle:version>2.7.4</sparkle:version>
-            <sparkle:shortVersionString>2.7.4</sparkle:shortVersionString>
+            <title>2.7.5</title>
+            <pubDate>Wed, 23 Dec 2026 20:04:28 +0000</pubDate>
+            <sparkle:version>2.7.5</sparkle:version>
+            <sparkle:shortVersionString>2.7.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://downloads.willowvoice.com/mac/v2.7.4/Willow.Installer.dmg" length="105467913" type="application/octet-stream" sparkle:edSignature="IGYrLGZAhO6Ry5TkmvfnAQTlvwnsekBeacuPwysMW6QiHFTtHuuuSNpgHisg1qdY8Uax8sClubQb2tOjHut4BA==" />
+            <enclosure url="https://github.com/LiuLawrence45/stt-sparkle-update/releases/download/v2.7.5/Willow.Installer.dmg" length="105485983" type="application/octet-stream" sparkle:edSignature="5tW05uCliDrsxy2pGxXhMa9f7UETmmRESm2PKU2fbu1YsOhCKZGOoNRTMnFWkJXSWm/d8IXtbl21RncO6I/dBw==" />
         </item>
     </channel>
 </rss>
